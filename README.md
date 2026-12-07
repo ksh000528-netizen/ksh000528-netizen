@@ -1,4 +1,4 @@
-<h2 align="center">안녕하세요, 김승현입니다 👋</h2>
+<h2 align="center">안녕하세요, 김승현입니다.😊</h2>
 
 <p align="center">
   <b><i>"Stay hungry, stay foolish."</i></b><br>
