@@ -31,7 +31,7 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
 </p>
 
-**AI** : LLM API 연동, 프롬프트 설계, Guardrail, 오케스트레이터 · 서브에이전트 구조
+**AI** : LLM API 연동, 프롬프트 설계, Guardrail, 오케스트레이터 · 서브에이전트 · 하네스 구조
 
 <br>
 
