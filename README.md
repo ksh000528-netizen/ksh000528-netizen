@@ -1,5 +1,8 @@
+<h2 align="center">안녕하세요, 김승현입니다.😊</h2>
+
 <p align="center">
-  <img src="assets/banner.svg" alt="안녕하세요, 김승현입니다. Stay hungry, stay foolish. — Steve Jobs" width="100%">
+  <b><i>"Stay hungry, stay foolish."</i></b><br>
+  <sub>— Steve Jobs</sub>
 </p>
 
 <br>
